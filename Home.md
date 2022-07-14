@@ -1,6 +1,6 @@
 Welcome to the laravel-api wiki!
 
-Here you can learn how to use [laravel-api](https://github.com/kadirermantr/laravel-api) project.
+Here you can learn how to use the project.
 
 
 ## Usage
