@@ -14,7 +14,8 @@ You don't need to do anything extra if you follow the steps below.
     * The controller class name should be: `UserController`
     * The request class name should be: `UserRequest`
 
-* For a table without timestamps, you should add the following code to the model class: `public $timestamps = false;`
+* For a table without timestamps, you should add the following code to the model class
+    * `public $timestamps = false;`
 
 
 ## To-Do List
