@@ -5,7 +5,7 @@ Here you can learn how to use [laravel-api](https://github.com/kadirermantr/lara
 
 ## Usage
 
-Every request runs from functions in [Controller](https://github.com/kadirermantr/laravel-api/blob/master/app/Http/Controllers/Controller.php) class
+Every request runs from functions in [Controller](https://github.com/kadirermantr/laravel-api/blob/master/app/Http/Controllers/Controller.php) class.
 
 You don't need to do anything extra if you follow the steps below.
 
@@ -13,6 +13,7 @@ You don't need to do anything extra if you follow the steps below.
     * The model class name should be: `User`
     * The controller class name should be: `UserController`
     * The request class name should be: `UserRequest`
+
 * For a table without timestamps, you should add the following code to the model class: `public $timestamps = false;`
 
 
