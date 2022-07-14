@@ -6,4 +6,4 @@ You can easily import postman collections and environments by clicking the butto
 
 ## Screenshots
 
-<img width="868" alt="image" src="https://user-images.githubusercontent.com/45540321/179099787-1f2cd00a-6283-4f1a-9ce1-69ed918372e8.png">
+![image](https://user-images.githubusercontent.com/45540321/179115981-1fee5cd2-09cc-4467-9fcf-f2dedf1ff487.png)
