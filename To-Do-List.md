@@ -1,5 +1,3 @@
-# To-Do List
-
 The list below is in order from newest to oldest.
 
 - [ ] Build request system
