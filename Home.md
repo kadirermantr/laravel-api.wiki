@@ -18,16 +18,6 @@ You don't need to do anything extra if you follow the steps below.
     * `public $timestamps = false;`
 
 
-## To-Do List
-
-- [x] Add new functions
-- [x] Create postman collections
-- [x] Create wiki page
-- [ ] Build request system
-- [ ] Build exception system
-- [ ] Get feedbacks
-
-
 ## Resources
 
 - [Laravel Documentation](https://laravel.com/docs/)
