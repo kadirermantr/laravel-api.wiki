@@ -9,6 +9,8 @@ Every request runs from functions in [Controller](https://github.com/kadirermant
 
 You don't need to do anything extra if you follow the steps below.
 
+* Run `sail artisan migrate`
+
 * This project adopts the Laravel naming conventions
     * The model class name should be: `User`
     * The controller class name should be: `UserController`
