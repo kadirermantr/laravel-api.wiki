@@ -2,6 +2,13 @@ Welcome to the laravel-api wiki!
 
 Here you can learn how to use the project.
 
+## Installation
+
+1. `cp .env.example .env`
+2. `composer install`
+3. `./vendor/bin/sail up -d`
+4. `./vendor/bin/sail artisan migrate --seed`
+
 
 ## Usage
 
